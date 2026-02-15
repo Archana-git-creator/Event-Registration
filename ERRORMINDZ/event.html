@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style4.css">
+    <title>Events</title>
+    </head>
+<body>
+    <center>
+    <h1>Events Available!</h1></center>
+    <img src="dance.jpg" style="cursor:pointer;" id="dance"></a>
+    <img src="Sing.jpg" style="cursor:pointer;" id="sing"></a>
+    <img src="fashion.jpg" style="cursor:pointer;" id="fashion"></a>
+    <img src="food.jpg" style="cursor:pointer;" id="food"></a>
+    <img src="quiz.jpg" style="cursor:pointer;" id="quiz"></a>
+}
+<script>
+    document.getElementById('dance').addEventListener('click',function(){
+        localStorage.setItem('selectedEvent','Dancing');
+        localStorage.setItem('selectedDate','21-02-2026');
+        window.location.href='register.html';
+    });
+    document.getElementById('sing').addEventListener('click',function(){
+        localStorage.setItem('selectedEvent','Singing');
+        localStorage.setItem('selectedDate','22-02-2026');
+        window.location.href='register.html';
+    });
+    document.getElementById('fashion').addEventListener('click',function(){
+        localStorage.setItem('selectedEvent','Fashionshow');
+        localStorage.setItem('selectedDate','23-02-2026');
+        window.location.href='register.html';
+    });
+    document.getElementById('food').addEventListener('click',function(){
+        localStorage.setItem('selectedEvent','FoodFest');
+        localStorage.setItem('selectedDate','24-02-2026');
+        window.location.href='register.html';
+    });
+    document.getElementById('quiz').addEventListener('click',function(){
+        localStorage.setItem('selectedEvent','Quiz');
+        localStorage.setItem('selectedDate','25-02-2026');
+        window.location.href='register.html';
+    });
+</script>
+</body>
+</html>

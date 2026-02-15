@@ -1,0 +1,37 @@
+h1{
+    color:blue;
+    animation: changeColor  2s infinite;
+}
+@keyframes changeColor{
+    0% {color:blueviolet;}
+    25%{color:crimson;}
+    50%{color:chartreuse;}
+    100%{color:darkgreen;}
+}
+#dance{
+    width:200px;
+    height:200px;
+    padding-left:150px;
+}
+#sing{
+    width:200px;
+    height:200px;
+    padding-left:150px;
+}
+#fashion{
+    width:200px;
+    height:200px;
+    padding-left:150px;
+}
+#food{
+    width:200px;
+    height:200px;
+    padding-left:350px;
+    padding-top:30px;
+}
+#quiz{
+    width:200px;
+    height:200px;
+    padding-left:100px;
+    padding-top:30px;
+}

@@ -1,0 +1,40 @@
+.h1 span{
+    font-size:50px;
+    color:blue;
+    animation:letterColor 2s infinite;
+    display:inline-block;
+}
+@keyframes letterColor{
+     5% {color:red;}
+     25%{color:green;}
+     50%{color:blue;}
+     100%{color:yellow;}
+}
+body{
+    background-image: url("cultural.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.box{
+    background-color: white;
+    width:300px;
+    height:300px;
+    text-align: center;
+    border-radius: 10px;
+    margin-top:60px;
+}
+#one{
+    background-color:blue;
+    color:white;
+}
+#two{
+    background-color:blue;
+    color:white;
+}
+#one:hover{
+    background-color:green;
+}
+#two:hover{
+    background-color:green;
+}

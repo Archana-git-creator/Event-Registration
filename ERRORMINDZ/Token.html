@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style6.css">
+    <title>Tokens</title>
+</head>
+<body>
+    <center>
+    <h3>Congratulations!</h3>
+    <h3>Your Event Token</h3>
+    <textarea rows="10" cols="50" id="tokenarea"></textarea>
+    
+    <script>
+    
+        var name=localStorage.getItem('Name');
+        var Email=localStorage.getItem('Email');
+        var mobno=localStorage.getItem('MobileNo');
+        var Eventname=localStorage.getItem('Eventname');
+        var Eventdate=localStorage.getItem('Eventdate');
+        var tokencontent="Hello "+ name + "\n\n\n"+
+                         "Email:"+Email + "\n"+
+                         "MobileNo:"+mobno + "\n"+
+                         "Eventname:"+Eventname + "\n"+
+                         "EventDate:"+Eventdate + "\n";
+        document.getElementById('tokenarea').value=tokencontent;
+    
+    </script>
+    </center>
+</body>
+</html>
